@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/home_24px"
+        android:title="@string/home_menu_title"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/navigation_search"
+        android:icon="@drawable/search_24px"
+        android:title="@string/search_menu_title"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/navigation_favorite"
+        android:icon="@drawable/favorite_24px"
+        android:title="@string/favorite_menu_title"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/person_24px"
+        android:title="@string/profile_menu_title"
+        app:showAsAction="ifRoom" />
+
+</menu>

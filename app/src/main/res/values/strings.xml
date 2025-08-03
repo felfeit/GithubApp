@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">GithubUser</string>
+    <string name="search_menu_title">Search</string>
+    <string name="home_menu_title">Home</string>
+    <string name="favorite_menu_title">Favorite</string>
+    <string name="profile_menu_title">Profile</string>
+    <string name="search_hint">Search users</string>
+    <string name="favorite_button_text">Add to favorite</string>
+    <string name="unfavorite_button_text">User added to favorite</string>
+    <string name="loading_text">Loading…</string>
+    <string name="error_icon_description">Error Icon</string>
+    <string name="try_again_text">Try Again</string>
+    <string name="followers_label_text">Followers</string>
+    <string name="following_label_text">Following</string>
+    <string name="repositories_label_text">Repositories</string>
+    <string name="search_initial_message">Start searching</string>
+    <string name="search_no_results">No user found</string>
+    <!-- Strings used for fragments for navigation -->
+
+    <string name="no_favorite_users">No users added to favorite</string>
+    <string name="no_bio_text">No bio</string>
+</resources>
