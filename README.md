@@ -1,12 +1,12 @@
-# GithubUserApp
+# 🐙 GithubUserApp
 GitHubUserApp adalah aplikasi Android yang memanfaatkan GitHub REST API untuk menampilkan data
 pengguna GitHub secara interaktif.
 Kamu bisa mencari pengguna GitHub, melihat detail profil mereka, daftar repository, followers,
 following, serta menyimpan pengguna favorit untuk diakses kembali dengan mudah.
 
-## Tampilan Aplikasi
+## 🖼️ Tampilan Aplikasi
 
-[Github App Preview]: # (Image URL)
+![Github App Preview](https://github.com/user-attachments/assets/2c7e4d44-d85f-4e14-a9a3-2e839d1e0c16)
 
 ## ✨ Fitur Utama
 
